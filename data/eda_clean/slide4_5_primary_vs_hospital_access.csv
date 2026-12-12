@@ -1,0 +1,18 @@
+region_code,region_label,primary_within_30min_pct,hospital_within_30min_pct,access_gap_pct_pts,is_calabarzon
+R13,NCR,99.9,99.9,0.0,False
+R08,Region VIII (Eastern Visayas),82.19,82.41,-0.22,False
+R01,Region I (Ilocos),96.57,97.1,-0.53,False
+R04A,Region IV-A (CALABARZON),96.61,97.19,-0.58,True
+R10,Region X (Northern Mindanao),91.02,91.83,-0.81,False
+R03,Region III (Central Luzon),94.96,95.81,-0.85,False
+R16,Region XIII (Caraga),85.94,87.47,-1.53,False
+R12,Region XII (SOCCSKSARGEN),88.12,89.79,-1.67,False
+R07,Region VII (Central Visayas),91.38,93.88,-2.5,False
+R05,Region V (Bicol),81.97,84.52,-2.55,False
+R02,Region II (Cagayan Valley),86.82,89.97,-3.15,False
+R14,CAR,80.18,83.34,-3.16,False
+R11,Region XI (Davao),85.18,89.82,-4.64,False
+R06,Region VI (Western Visayas),88.17,93.51,-5.34,False
+R17,MIMAROPA,66.1,74.67,-8.57,False
+R15,BARMM,67.86,76.75,-8.89,False
+R09,Region IX (Zamboanga Peninsula),62.04,75.53,-13.49,False

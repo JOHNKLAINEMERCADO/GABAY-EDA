@@ -1,0 +1,17 @@
+region,dswd_field_office,population,dswd_aics_target_gaa,dswd_aics_clients,region_code,region_label,pop_share_pct,aics_share_pct,aics_apr,aics_per_10k,is_calabarzon
+NCR,National Capital Region,14001751,484541,907596,R13,NCR,12.943,13.037,1.007,648.2,False
+CAR,Cordillera Administrative Region,1808985,74826,202773,R14,CAR,1.672,2.913,1.742,1120.92,False
+Region I,Field Office I - Ilocos Region,5342453,219255,485028,R01,Region I (Ilocos),4.938,6.967,1.411,907.88,False
+Region II,Field Office II - Cagayan Valley,3777608,424606,661731,R02,Region II (Cagayan Valley),3.492,9.505,2.722,1751.72,False
+Region III,Field Office III - Central Luzon,12989074,320937,531802,R03,Region III (Central Luzon),12.007,7.639,0.636,409.42,False
+Region IV-A,Field Office 4A - CALABARZON,16933234,442776,775682,R04A,Region IV-A (CALABARZON),15.653,11.142,0.712,458.08,True
+MIMAROPA,Field Office - MIMAROPA,3245446,106030,300505,R17,MIMAROPA,3.0,4.316,1.439,925.93,False
+Region V,Field Office V - Bicol Region,6064426,194008,345805,R05,Region V (Bicol),5.606,4.967,0.886,570.22,False
+Region VI,Field Office VI - Western Visayas (incl. Negros Occ.),8167175,383951,332075,R06,Region VI (Western Visayas),7.549,4.77,0.632,406.6,False
+Region VII,Field Office VII - Central Visayas (incl. Negros Or. & Siquijor),8240555,355756,539523,R07,Region VII (Central Visayas),7.617,7.75,1.017,654.72,False
+Region VIII,Field Office VIII - Eastern Visayas,4625929,156002,296811,R08,Region VIII (Eastern Visayas),4.276,4.263,0.997,641.62,False
+Region IX,Field Office IX - Zamboanga Peninsula,5089934,237717,556233,R09,Region IX (Zamboanga Peninsula),4.705,7.99,1.698,1092.81,False
+Region X,Field Office X - Northern Mindanao,5178326,144287,305298,R10,Region X (Northern Mindanao),4.787,4.385,0.916,589.57,False
+Region XI,Field Office XI - Davao Region,5389422,322964,412031,R11,Region XI (Davao),4.982,5.918,1.188,764.52,False
+Region XII,Field Office XII - SOCCSKSARGEN,4462776,123113,197558,R12,Region XII (SOCCSKSARGEN),4.125,2.838,0.688,442.68,False
+Region XIII,Field Office XIII - Caraga Region,2865196,112888,111333,R16,Region XIII (Caraga),2.648,1.599,0.604,388.57,False

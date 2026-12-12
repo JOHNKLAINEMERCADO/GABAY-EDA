@@ -1,0 +1,81 @@
+province_key,region_code,region_label,poverty_incidence_pct,pct_pop_gt_60min,quadrant,is_batangas
+CAMARINES SUR,R05,Region V (Bicol),23.0,4.56,Critical Underserved (High Poverty + High Isolation),False
+BUKIDNON,R10,Region X (Northern Mindanao),21.0,4.23,High Poverty / Accessible,False
+EASTERN SAMAR,R08,Region VIII (Eastern Visayas),20.0,18.05,Critical Underserved (High Poverty + High Isolation),False
+ZAMBOANGA DEL NORTE,R09,Region IX (Zamboanga Peninsula),18.6,9.98,Critical Underserved (High Poverty + High Isolation),False
+MAGUINDANAO,R15,BARMM,18.4,7.11,Critical Underserved (High Poverty + High Isolation),False
+CATANDUANES,R05,Region V (Bicol),18.0,2.87,High Poverty / Accessible,False
+COTABATO CITY,R15,BARMM,16.7,5.83,Critical Underserved (High Poverty + High Isolation),False
+SARANGANI,R12,Region XII (SOCCSKSARGEN),16.2,11.91,Critical Underserved (High Poverty + High Isolation),False
+NEGROS OCCIDENTAL,R18,NIR (Negros Island Region),15.8,2.48,High Poverty / Accessible,False
+SAMAR,R08,Region VIII (Eastern Visayas),15.7,20.4,Critical Underserved (High Poverty + High Isolation),False
+DINAGAT ISLANDS,R16,Region XIII (Caraga),15.5,13.68,Critical Underserved (High Poverty + High Isolation),False
+LANAO DEL NORTE,R10,Region X (Northern Mindanao),15.5,1.81,High Poverty / Accessible,False
+SORSOGON,R05,Region V (Bicol),15.1,3.23,High Poverty / Accessible,False
+OCCIDENTAL MINDORO,R17,MIMAROPA,14.3,10.11,Critical Underserved (High Poverty + High Isolation),False
+ORIENTAL MINDORO,R17,MIMAROPA,14.2,4.53,Critical Underserved (High Poverty + High Isolation),False
+ALBAY,R05,Region V (Bicol),13.9,4.3,Critical Underserved (High Poverty + High Isolation),False
+AGUSAN DEL SUR,R16,Region XIII (Caraga),13.9,3.4,High Poverty / Accessible,False
+ROMBLON,R17,MIMAROPA,13.4,15.12,Critical Underserved (High Poverty + High Isolation),False
+MASBATE,R05,Region V (Bicol),12.7,23.43,Critical Underserved (High Poverty + High Isolation),False
+NORTHERN SAMAR,R08,Region VIII (Eastern Visayas),12.5,24.79,Critical Underserved (High Poverty + High Isolation),False
+LEYTE,R08,Region VIII (Eastern Visayas),12.4,3.12,High Poverty / Accessible,False
+DAVAO ORIENTAL,R11,Region XI (Davao),12.1,12.67,Critical Underserved (High Poverty + High Isolation),False
+NEGROS ORIENTAL,R18,NIR (Negros Island Region),12.0,3.66,High Poverty / Accessible,False
+TAWI-TAWI,R15,BARMM,11.6,58.41,Critical Underserved (High Poverty + High Isolation),False
+MISAMIS ORIENTAL,R10,Region X (Northern Mindanao),11.1,1.08,High Poverty / Accessible,False
+BOHOL,R07,Region VII (Central Visayas),11.0,6.97,Critical Underserved (High Poverty + High Isolation),False
+DAVAO OCCIDENTAL,R11,Region XI (Davao),10.9,29.99,Critical Underserved (High Poverty + High Isolation),False
+CAMARINES NORTE,R05,Region V (Bicol),10.8,5.78,Critical Underserved (High Poverty + High Isolation),False
+BASILAN,R15,BARMM,10.4,26.85,Critical Underserved (High Poverty + High Isolation),False
+SULU,R09,Region IX (Zamboanga Peninsula),9.5,29.06,Critical Underserved (High Poverty + High Isolation),False
+PALAWAN,R17,MIMAROPA,9.0,19.98,Critical Underserved (High Poverty + High Isolation),False
+ZAMBOANGA DEL SUR,R09,Region IX (Zamboanga Peninsula),8.8,7.15,Critical Underserved (High Poverty + High Isolation),False
+COTABATO,R12,Region XII (SOCCSKSARGEN),8.7,3.39,High Poverty / Accessible,False
+CEBU,R07,Region VII (Central Visayas),8.2,2.51,High Poverty / Accessible,False
+QUEZON,R04A,Region IV-A (CALABARZON),8.0,6.49,Critical Underserved (High Poverty + High Isolation),False
+BILIRAN,R08,Region VIII (Eastern Visayas),7.8,5.85,Critical Underserved (High Poverty + High Isolation),False
+MISAMIS OCCIDENTAL,R10,Region X (Northern Mindanao),7.2,1.52,High Poverty / Accessible,False
+AURORA,R03,Region III (Central Luzon),6.8,11.01,Critical Underserved (High Poverty + High Isolation),False
+CAPIZ,R06,Region VI (Western Visayas),6.7,2.97,High Poverty / Accessible,False
+IFUGAO,R14,CAR,6.3,7.4,Critical Underserved (High Poverty + High Isolation),False
+ILOILO,R06,Region VI (Western Visayas),6.3,3.09,High Poverty / Accessible,False
+ISABELA,R02,Region II (Cagayan Valley),6.0,1.09,Lower Risk (Low Poverty + Accessible),False
+SURIGAO DEL NORTE,R16,Region XIII (Caraga),5.6,13.44,Low Poverty / Isolated,False
+PANGASINAN,R01,Region I (Ilocos),5.6,0.6,Lower Risk (Low Poverty + Accessible),False
+AGUSAN DEL NORTE,R16,Region XIII (Caraga),5.5,1.73,Lower Risk (Low Poverty + Accessible),False
+MARINDUQUE,R17,MIMAROPA,5.3,3.73,Lower Risk (Low Poverty + Accessible),False
+DAVAO DEL SUR,R11,Region XI (Davao),5.3,1.08,Lower Risk (Low Poverty + Accessible),False
+CAMIGUIN,R10,Region X (Northern Mindanao),5.3,0.03,Lower Risk (Low Poverty + Accessible),False
+SOUTH COTABATO,R12,Region XII (SOCCSKSARGEN),5.2,0.1,Lower Risk (Low Poverty + Accessible),False
+ANTIQUE,R06,Region VI (Western Visayas),5.0,9.83,Low Poverty / Isolated,False
+ZAMBALES,R03,Region III (Central Luzon),4.8,5.58,Low Poverty / Isolated,False
+ABRA,R14,CAR,4.0,13.66,Low Poverty / Isolated,False
+SURIGAO DEL SUR,R16,Region XIII (Caraga),4.0,5.34,Low Poverty / Isolated,False
+APAYAO,R14,CAR,3.6,10.42,Low Poverty / Isolated,False
+SOUTHERN LEYTE,R08,Region VIII (Eastern Visayas),3.4,2.86,Lower Risk (Low Poverty + Accessible),False
+TARLAC,R03,Region III (Central Luzon),3.4,0.53,Lower Risk (Low Poverty + Accessible),False
+CAGAYAN,R02,Region II (Cagayan Valley),3.3,2.49,Lower Risk (Low Poverty + Accessible),False
+ISABELA CITY,R09,Region IX (Zamboanga Peninsula),3.2,25.72,Low Poverty / Isolated,False
+LANAO DEL SUR,R15,BARMM,3.2,3.64,Lower Risk (Low Poverty + Accessible),False
+QUIRINO,R02,Region II (Cagayan Valley),3.1,4.34,Low Poverty / Isolated,False
+LAGUNA,R04A,Region IV-A (CALABARZON),3.1,0.64,Lower Risk (Low Poverty + Accessible),False
+DAVAO DEL NORTE,R11,Region XI (Davao),2.9,4.04,Lower Risk (Low Poverty + Accessible),False
+BATAAN,R03,Region III (Central Luzon),2.7,5.31,Low Poverty / Isolated,False
+BULACAN,R03,Region III (Central Luzon),2.7,1.85,Lower Risk (Low Poverty + Accessible),False
+RIZAL,R04A,Region IV-A (CALABARZON),2.7,1.23,Lower Risk (Low Poverty + Accessible),False
+NUEVA VIZCAYA,R02,Region II (Cagayan Valley),2.6,3.18,Lower Risk (Low Poverty + Accessible),False
+ILOCOS SUR,R01,Region I (Ilocos),2.4,3.06,Lower Risk (Low Poverty + Accessible),False
+GUIMARAS,R06,Region VI (Western Visayas),2.1,6.39,Low Poverty / Isolated,False
+KALINGA,R14,CAR,2.0,3.98,Lower Risk (Low Poverty + Accessible),False
+LA UNION,R01,Region I (Ilocos),1.9,0.92,Lower Risk (Low Poverty + Accessible),False
+BATANES,R02,Region II (Cagayan Valley),1.3,17.35,Low Poverty / Isolated,False
+CAVITE,R04A,Region IV-A (CALABARZON),1.2,0.16,Lower Risk (Low Poverty + Accessible),False
+BATANGAS,R04A,Region IV-A (CALABARZON),0.9,0.42,Lower Risk (Low Poverty + Accessible),True
+BENGUET,R14,CAR,0.7,6.29,Low Poverty / Isolated,False
+SIQUIJOR,R18,NIR (Negros Island Region),0.4,1.44,Lower Risk (Low Poverty + Accessible),False
+PAMPANGA,R03,Region III (Central Luzon),0.2,4.1,Lower Risk (Low Poverty + Accessible),False
+ZAMBOANGA SIBUGAY,R09,Region IX (Zamboanga Peninsula),0.02,14.48,Low Poverty / Isolated,False
+AKLAN,R06,Region VI (Western Visayas),0.02,2.47,Lower Risk (Low Poverty + Accessible),False
+ILOCOS NORTE,R01,Region I (Ilocos),0.02,1.21,Lower Risk (Low Poverty + Accessible),False
+NUEVA ECIJA,R03,Region III (Central Luzon),0.02,0.91,Lower Risk (Low Poverty + Accessible),False
